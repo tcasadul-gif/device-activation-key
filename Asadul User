@@ -16,5 +16,11 @@
         "key": "Sijar1122",
         "expirydate": "16-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "3f680d5515bf78e3",
+        "key": "Malek1122",
+        "expirydate": "16-01-2027",
+        "Allowoffline": false
     }
 ]
